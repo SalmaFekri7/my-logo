@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="appmod.online logo">
+  <defs>
+    <linearGradient id="g-neon" x1="0" x2="1">
+      <stop offset="0" stop-color="#32ff6a"></stop>
+      <stop offset="1" stop-color="#00d05b"></stop>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"></feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="coloredBlur"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- background safe area (transparent) -->
+  <rect width="1200" height="240" fill="transparent"></rect>
+
+  <!-- Mascot group (left) -->
+  <g id="mascot" transform="translate(40,18)">
+    <!-- body -->
+    <rect x="0" y="70" width="140" height="96" rx="26" ry="26" fill="#111214" stroke="url(#g-neon)" stroke-width="3"></rect>
+    <!-- head -->
+    <g transform="translate(40,4)">
+      <ellipse cx="30" cy="40" rx="44" ry="34" fill="#0f1112" stroke="url(#g-neon)" stroke-width="3"></ellipse>
+      <!-- antennas -->
+      <rect x="10" y="-6" width="6" height="22" rx="3" fill="#0f1112" stroke="url(#g-neon)" stroke-width="2"></rect>
+      <rect x="52" y="-6" width="6" height="22" rx="3" fill="#0f1112" stroke="url(#g-neon)" stroke-width="2"></rect>
+      <circle cx="13" cy="-8" r="5" fill="#32ff6a" filter="url(#glow)"></circle>
+      <circle cx="65" cy="-8" r="5" fill="#32ff6a" filter="url(#glow)"></circle>
+      <!-- eyes -->
+      <g transform="translate(6,26)">
+        <rect x="2" y="0" width="18" height="8" rx="3" fill="#07110b" stroke="#9affc7" stroke-width="2"></rect>
+        <rect x="34" y="0" width="18" height="8" rx="3" fill="#07110b" stroke="#9affc7" stroke-width="2"></rect>
+      </g>
+      <!-- headphone band -->
+      <path d="M-8,34 Q30,-10 70,34" fill="none" stroke="#0c0f10" stroke-width="10" stroke-linecap="round"></path>
+      <circle cx="-8" cy="34" r="13" fill="#0c0f10" stroke="url(#g-neon)" stroke-width="2"></circle>
+      <circle cx="70" cy="34" r="13" fill="#0c0f10" stroke="url(#g-neon)" stroke-width="2"></circle>
+    </g>
+
+    <!-- controller in hands (stylized) -->
+    <g transform="translate(10,110) scale(0.95)">
+      <rect x="10" y="8" width="100" height="44" rx="12" ry="12" fill="#0e1112" stroke="url(#g-neon)" stroke-width="2"></rect>
+      <circle cx="36" cy="30" r="6" fill="#9affc7"></circle>
+      <circle cx="76" cy="22" r="6" fill="#9affc7"></circle>
+      <rect x="58" y="30" width="6" height="6" rx="1" ry="1" fill="#9affc7"></rect>
+    </g>
+  </g>
+
+  <!-- Text: appmod.online -->
+  <g id="wordmark" transform="translate(220,140)">
+    <!-- main word -->
+    <text x="0" y="0" font-family="Orbitron, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="800" font-size="64" letter-spacing="3" fill="url(#g-neon)" style="text-transform:lowercase;">
+      appmod
+    </text>
+    <!-- .online in lighter weight and slightly smaller -->
+    <text x="318" y="2" font-family="Orbitron, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="600" font-size="36" fill="#cfeed7" letter-spacing="1">
+      .online
+    </text>
+
+    <!-- thin tech underline to emphasize long layout -->
+    <rect x="0" y="16" width="420" height="6" rx="3" ry="3" fill="#0f1112" stroke="url(#g-neon)" stroke-width="1" opacity="0.35"></rect>
+  </g>
+
+  <!-- small accent circuits behind for a subtle tech vibe -->
+  <g transform="translate(220,18)" opacity="0.12">
+    <rect x="0" y="0" width="360" height="44" rx="6" ry="6" fill="#32ff6a"></rect>
+    <rect x="10" y="6" width="340" height="32" rx="4" ry="4" fill="#111214"></rect>
+  </g>
+</svg>
